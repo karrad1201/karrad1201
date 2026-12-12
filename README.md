@@ -1,64 +1,49 @@
-<div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=28&duration=3000&pause=1000&color=BB86FC&center=true&vCenter=true&width=500&lines=Hey%2C+I'm+Karrad;Backend+Engineer;Go+%7C+Python+%7C+Rust;Building+things+that+scale" alt="Typing SVG" />
-</div>
+# Dmitry Kara
 
-<br/>
+**Backend & Platform Engineer · Python, Go, Rust**
 
-```go
-package main
+[Portfolio](https://karrad.tech/en/) · [Résumé](https://karrad.tech/en/resume) · [Telegram](https://t.me/Karrrad) · [Email](mailto:karad120109@gmail.com)
 
-type Developer struct {
-    Name     string
-    Location string
-    Focus    []string
-    Stack    map[string][]string
-}
+I started out building services for freelance clients. Today I work on backend architecture, AI infrastructure and performance across language boundaries. I also lead development of a university knowledge service.
 
-var me = Developer{
-    Name:     "Dmitry (karrad)",
-    Location: "Russia",
-    Focus:    []string{"Backend", "Fintech", "SaaS", "Telegram ecosystems"},
-    Stack: map[string][]string{
-        "Languages":  {"Go", "Python", "Rust", "TypeScript"},
-        "Frameworks": {"FastAPI", "aiogram", "NestJS", "Compose Multiplatform"},
-        "Infra":      {"Docker", "Redis", "PostgreSQL", "MariaDB"},
-        "Protocols":  {"REST", "gRPC", "WebSocket", "Telegram Bot API"},
-    },
-}
-```
+## Current work
 
-<br/>
+**Neurodemic · Software Developer at Ruspromfinans**
 
-## What I build
+Since 19 November 2026
 
-| Project | Stack | Description |
-|---------|-------|-------------|
-| [ticketsbackend](https://github.com/karrad1201/ticketsbackend) | Go | Visit Kalmykia — ticket platform backend |
-| [DTAP-golang](https://github.com/karrad1201/DTAP-golang) | Go | Dual Token Auth Protocol — GJWT + LJWT, geo-binding |
-| [teenfreelance](https://github.com/karrad1201/teenfreelance) | Python + Next.js | Freelance platform for students, Clean Arch |
-| [AccMarketBackend](https://github.com/karrad1201/AccMarketBackend) | Go | Account marketplace — microservices |
-| [elbrusbot](https://github.com/karrad1201/elbrusbot) | Go | ElbrusVPN v4 — lifecycle + Telegram bots |
-| [IAR](https://github.com/karrad1201/IAR) | Rust | Impulse Anticipator & Rider — algo trading core |
-| [restfastapitemplate](https://github.com/karrad1201/restfastapitemplate) | Python | Production-ready FastAPI template |
-| [denta.land.backend](https://github.com/karrad1201/denta.land.backend) | Python | Dental platform backend |
+I’m refactoring screenplay outline generation for an AI film studio. I set up S3 storage for staging and coordinate parallel development with AI agents, code review and integration. I’m designing an agent model that separates reasoning, task context and access permissions.
 
-<br/>
+**Algotrade Platform · Backtesting and simulation**
 
-<div align="center">
+A running session crashed when a settings handler tried to read six fields missing from the request model. I added the fields and wrote a test that parses Python code to catch mismatches before the service starts. I also added a market regime filter and checked it on historical data. [IAR](https://github.com/karrad1201/IAR) is the early Rust scoring engine.
 
-[![GitHub Stats](https://github-readme-stats.vercel.app/api?username=karrad1201&show_icons=true&theme=transparent&hide_border=true&title_color=bb86fc&icon_color=03dac6&text_color=f0f0f0&include_all_commits=true)](https://github.com/karrad1201)
-&nbsp;&nbsp;
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=karrad1201&layout=compact&theme=transparent&hide_border=true&title_color=bb86fc&text_color=f0f0f0&langs_count=6)](https://github.com/karrad1201)
+## Selected projects
 
-</div>
+### [UUST Knowledge Base](https://github.com/wprojectsuust/knowledge_base) · [Live demo](https://karrad.tech/uunit/)
 
-<br/>
+As lead developer, I owned the architecture, backend, frontend and deployment. The assistant answers student questions using university sources. A single message can ask about a class and how to get there. The backend runs independent lookups concurrently, and the UI shows progress and source links. My teammate handled the ML models, embeddings and semantic retrieval.
 
-<div align="center">
+FastAPI · PostgreSQL · TypeScript · Next.js · Docker · GitHub Actions
 
-[![Telegram](https://img.shields.io/badge/Telegram-@KarrradM-2CA5E0?style=flat-square&logo=telegram&logoColor=white)](https://t.me/KarrradM)
-[![Email](https://img.shields.io/badge/Email-karad120109@gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:karad120109@gmail.com)
-[![Site](https://img.shields.io/badge/Site-karrad1201.github.io-bb86fc?style=flat-square&logo=github&logoColor=white)](https://karrad1201.github.io)
-[![Kwork](https://img.shields.io/badge/Kwork-karrad-00b956?style=flat-square&logoColor=white)](https://kwork.ru/user/karrad)
+### Cliental / LeadBot
 
-</div>
+As tech lead I connected the API and message workers through Redis Streams. To speed up morphological search across Telegram messages, I moved computation to Go and batched calls from Python through Cython and cgo.
+
+### [Visit Kalmykia](https://github.com/karrad1201/ticketsbackend)
+
+I worked on the Kotlin and Spring Boot backend for a ticketing platform with a mobile app and web dashboard. I added free events and image galleries, fixed image uploads and made sure files survived deployments.
+
+### [Studlenta](https://github.com/wprojectsuust/studlenta) · [Live demo](https://karrad.tech/studlenta)
+
+For our university hackathon I implemented the moderation workflow and image processing for an events feed. The server generates 640 px previews, and the browser selects a suitable image with `srcset`. [Our team measured](https://github.com/wprojectsuust/studlenta/blob/main/docs/adr/0013-read-cache.md) about **0.4 MB for eight previews**, down from 4 MB for the original images.
+
+FastAPI · asyncpg · PostgreSQL · Next.js · Docker
+
+## Research and earlier work
+
+- **CPE Research** — exploring chess endgame classes and checking simplifications against Syzygy tablebases, including the fifty-move rule.
+- **ElbrusVPN** — moving a Python service to Go microservices.
+- **[DTAP](https://github.com/karrad1201/DTAP-golang)** — device-bound two-tier authentication in Go.
+
+I study Software Solutions Development at Ufa University of Science and Technology (since 2026). I work primarily in Python, Go and Rust, with Kotlin, TypeScript, C and Cython for application and native code.
