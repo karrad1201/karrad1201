@@ -8,7 +8,7 @@ I started out building services for freelance clients. Today I work on backend a
 
 ## Current work
 
-**Neurodemic · Software Developer at Ruspromfinans**
+**Software Developer at Neurodemic LLC**
 
 Since 19 November 2026
 
